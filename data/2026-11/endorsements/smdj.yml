@@ -70,7 +70,7 @@ archived:
     snapshot: https://web.archive.org/web/20261014231032/https://www.smdailyjournal.com/opinion/editorials/hsieh-richardson-for-south-san-francisco-unified-school-district-board-of-trustees/article_b3e62f36-3892-4fa7-8a71-2458bd6492cb.html
   - source: https://www.smdailyjournal.com/opinion/editorials/yes-on-measure-r-for-burlingame-schools/article_4fb1e725-bc4d-4562-bc98-736aa2de3620.html
     snapshot: https://web.archive.org/web/20261014231053/https://www.smdailyjournal.com/opinion/editorials/yes-on-measure-r-for-burlingame-schools/article_4fb1e725-bc4d-4562-bc98-736aa2de3620.html
-fetchedAt: 2026-12-05
+fetchedAt: 2026-12-06
 hasReasoning: true
 rejectedQuotes:
   - text: The current system is regressive, meaning the more money a business makes, the less it will pay.
@@ -92,42 +92,12 @@ picks:
   us-rep-16:
     pick:
       - Sam Liccardo
-  assembly-21:
-    pick:
-      - Diane Papan
   assembly-23:
     pick:
       - Marc Berman
-  prop-1:
-    pick: Y
-  prop-2:
-    pick: Y
-  prop-3:
-    pick: Y
-  prop-4:
-    pick: N
-  prop-5:
-    pick: N
-  prop-37:
-    pick: Y
-  prop-38:
-    pick: N
-  prop-39:
-    pick: N
-  prop-40:
-    pick: N
-  prop-41:
-    pick: N
-  prop-42:
-    pick: N
-  prop-43:
-    pick: N
-  prop-44:
-    pick: N
-  prop-45:
-    pick: N
-  rtm:
-    pick: Y
+  assembly-21:
+    pick:
+      - Diane Papan
   san-mateo-county-supervisor-5:
     pick:
       - Mark Nagales
@@ -138,26 +108,34 @@ picks:
         source: https://www.smdailyjournal.com/opinion/editorials/editorial-nagales-for-district-5-board-of-supervisors/article_c43d10a2-0417-47b8-bd14-db43d80f8651.html
       - text: He is involved, active and engaged with anyone who seeks ways to better the community overall.
         source: https://www.smdailyjournal.com/opinion/editorials/editorial-nagales-for-district-5-board-of-supervisors/article_c43d10a2-0417-47b8-bd14-db43d80f8651.html
-  san-mateo-county-board-of-education-2:
-    pick:
-      - Dana Johnson
-    quotes:
-      - text: Gerard is in the game, and understands the role but Johnson exhibits more creativity — including connecting incarcerated youth with college and job training programs and making new community partnerships for assistance.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-johnson-for-board-of-education/article_63e644b2-1dbd-4f8d-8fee-60b79fca4a9e.html
-  san-mateo-county-measure-l:
-    pick: N
-  san-mateo-county-measure-aa:
-    pick: N
-  san-mateo-county-measure-j:
-    pick: Y
-  san-mateo-county-measure-u:
-    pick: Y
   smcccd-trustee-area-2:
     pick:
       - Mike Guingona
     quotes:
       - text: Guingona is well versed in the district’s finances, plans, challenges and opportunities.
         source: https://www.smdailyjournal.com/opinion/editorials/editorial-guingona-for-area-2-community-college-trustee/article_0ca98605-cf72-4269-88af-fd3cdfd06a6e.html
+  san-mateo-county-board-of-education-2:
+    pick:
+      - Dana Johnson
+    quotes:
+      - text: Gerard is in the game, and understands the role but Johnson exhibits more creativity — including connecting incarcerated youth with college and job training programs and making new community partnerships for assistance.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-johnson-for-board-of-education/article_63e644b2-1dbd-4f8d-8fee-60b79fca4a9e.html
+  smuhsd-trustee-area-3:
+    pick:
+      - Diana Harris
+    quotes:
+      - text: As a teacher in the San Mateo-Foster City School District, she knows what the current classroom challenges are for those at the ground level in the education field.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-harris-proctor-for-san-mateo-union-high-school-district-board/article_08a8790e-6e35-44e0-99f8-407d563b0c33.html
+      - text: We also like her idea of having regular community listening sessions outside of board meetings to reach those who may be unable to attend.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-harris-proctor-for-san-mateo-union-high-school-district-board/article_08a8790e-6e35-44e0-99f8-407d563b0c33.html
+      - text: She is knowledgable, informed and a natural connector and collaborator.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-harris-proctor-for-san-mateo-union-high-school-district-board/article_08a8790e-6e35-44e0-99f8-407d563b0c33.html
+  smuhsd-trustee-area-5:
+    pick:
+      - Alison Proctor
+    quotes:
+      - text: Proctor has long been known as an active listener who digs into data and makes decisions based on what is best for students first, but also considers the impact on the larger school community.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-harris-proctor-for-san-mateo-union-high-school-district-board/article_08a8790e-6e35-44e0-99f8-407d563b0c33.html
   ssfusd-trustee-area-c:
     pick:
       - Chialin Hsieh
@@ -178,22 +156,6 @@ picks:
         source: https://www.smdailyjournal.com/opinion/editorials/hsieh-richardson-for-south-san-francisco-unified-school-district-board-of-trustees/article_b3e62f36-3892-4fa7-8a71-2458bd6492cb.html
       - text: Lara has a good and positive energy to him and could help energize participation. But he appears to know more about San Francisco, the city in which he teaches, than South San Francisco.
         source: https://www.smdailyjournal.com/opinion/editorials/hsieh-richardson-for-south-san-francisco-unified-school-district-board-of-trustees/article_b3e62f36-3892-4fa7-8a71-2458bd6492cb.html
-  smuhsd-trustee-area-3:
-    pick:
-      - Diana Harris
-    quotes:
-      - text: As a teacher in the San Mateo-Foster City School District, she knows what the current classroom challenges are for those at the ground level in the education field.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-harris-proctor-for-san-mateo-union-high-school-district-board/article_08a8790e-6e35-44e0-99f8-407d563b0c33.html
-      - text: We also like her idea of having regular community listening sessions outside of board meetings to reach those who may be unable to attend.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-harris-proctor-for-san-mateo-union-high-school-district-board/article_08a8790e-6e35-44e0-99f8-407d563b0c33.html
-      - text: She is knowledgable, informed and a natural connector and collaborator.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-harris-proctor-for-san-mateo-union-high-school-district-board/article_08a8790e-6e35-44e0-99f8-407d563b0c33.html
-  smuhsd-trustee-area-5:
-    pick:
-      - Alison Proctor
-    quotes:
-      - text: Proctor has long been known as an active listener who digs into data and makes decisions based on what is best for students first, but also considers the impact on the larger school community.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-harris-proctor-for-san-mateo-union-high-school-district-board/article_08a8790e-6e35-44e0-99f8-407d563b0c33.html
   sequoia-uhsd-trustee-area-a:
     pick:
       - Alon Shiran
@@ -222,36 +184,16 @@ picks:
         source: https://www.smdailyjournal.com/opinion/editorials/editorial-lipkin-chawla-tripathi-for-san-carlos-school-board/article_f9ee0b59-6fcc-4471-8ecf-0f3f5249f78d.html
         about:
           - Megha Chawla
-  san-carlos-sd-measure-k:
-    pick: Y
-    quotes:
-      - text: The San Carlos School District is one of the few in the county that is adding enrollment and its state-designated funding formula continues to be in flux — meaning officials are never sure how long the current way it receives tax revenue will continue.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measure-k/article_bd4952ba-c190-4a56-ae3f-e14f5b9356e2.html
-      - text: Approving Measure K would allow for more teachers to be funded.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measure-k/article_bd4952ba-c190-4a56-ae3f-e14f5b9356e2.html
-  smcccd-measure-v:
-    pick: Y
-  smfcsd-measure-w:
-    pick: Y
-  belmont-measure-y:
-    pick: Y
-  burlingame-sd-measure-r:
-    pick: Y
-  burlingame-measure-d:
-    pick: Y
-    quotes:
-      - text: Raising the hotel tax in Burlingame from 12% to 15% to generate an additional $5.7 million a year for the city’s coffers is a no-brainer.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measure-d/article_1202b9ee-9707-463f-9b29-b6605fc30017.html
-      - text: Out-of-town visitors bring revenue but they also bring impact, and the idea behind the tax is that the revenue will offset that impact on our roads, parks and other infrastructure.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measure-d/article_1202b9ee-9707-463f-9b29-b6605fc30017.html
-  burlingame-council-3:
+  south-san-francisco-council-3:
     pick:
-      - Howard Wettan
+      - Buenaflor (Flor) Nicolas
     quotes:
-      - text: As a member of the Traffic, Safety and Parking Commission, Wettan knows the city’s needs to keep the streets safe for all through thoughtful decisions that don’t pit people against each other but rather look for wins for all.
-        source: https://www.smdailyjournal.com/opinion/editorials/wettan-for-district-3-burlingame-city-council/article_9d79323e-6766-4c12-a1cb-6115386874a2.html
-      - text: As a member of the Parks and Recreation Commission, Wettan didn’t shy from controversial topics and found solutions that benefited Burlingame.
-        source: https://www.smdailyjournal.com/opinion/editorials/wettan-for-district-3-burlingame-city-council/article_9d79323e-6766-4c12-a1cb-6115386874a2.html
+      - text: Flor Nicolas may not be the most progressive member of the South San Francisco City Council, but she listens to constituents, puts thought into her decisions and responds and votes accordingly.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-nicolas-for-south-san-francisco-district-3/article_a53021af-b9b9-4f1f-9745-42061a89773e.html
+      - text: District elections were intended to put elected officials more in touch with their constituents and Nicolas has proven she has her ear to the ground and responds accordingly.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-nicolas-for-south-san-francisco-district-3/article_a53021af-b9b9-4f1f-9745-42061a89773e.html
+      - text: Nicolas has a practical stance when it comes to city issues, and the city overall benefits from her know-how, perspective and experience.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-nicolas-for-south-san-francisco-district-3/article_a53021af-b9b9-4f1f-9745-42061a89773e.html
   foster-city-council-1:
     pick:
       - Phoebe Shin Venkat
@@ -262,75 +204,6 @@ picks:
         source: https://www.smdailyjournal.com/opinion/editorials/editorial-venkat-for-district-1-foster-city-council/article_c9deeec4-18d4-4bf0-9215-9c4aa02daa20.html
       - text: Venkat has proven to be a quick learner and her ability to communicate and bring a needed perspective to the city gives her the edge in this contest.
         source: https://www.smdailyjournal.com/opinion/editorials/editorial-venkat-for-district-1-foster-city-council/article_c9deeec4-18d4-4bf0-9215-9c4aa02daa20.html
-  half-moon-bay-council-1:
-    pick:
-      - Robert Brownstone
-    quotes:
-      - text: David Gorn, running against Brownstone, is well-versed in the city and understands its operations. However, his emphasis on merely fighting the state is dangerous.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-booker-brownstone-and-ruddock-for-half-moon-bay-city-council/article_79bbc030-75ba-4470-9893-2489506d8b3e.html
-  half-moon-bay-council-4:
-    pick:
-      - Debbie Ruddock
-    quotes:
-      - text: Ron Kie, running against Ruddock, also understands the city and is well versed in its issues. Yet Ruddock has her pulse on the city and can navigate its politics well to find a solution that could serve the most people.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-booker-brownstone-and-ruddock-for-half-moon-bay-city-council/article_79bbc030-75ba-4470-9893-2489506d8b3e.html
-  half-moon-bay-council-5:
-    pick:
-      - Steven R. Booker
-  half-moon-bay-measure-i:
-    pick: Y
-  half-moon-bay-measure-q:
-    pick: Y
-    quotes:
-      - text: It provides housing described as needed in the city’s housing element.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measure-q/article_8a11ce9c-4954-4df7-8c3e-4a543a23b4d7.html
-      - text: It will be properly managed and eventually accepted. Not only that, it provides a form of housing that is needed by the community.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measure-q/article_8a11ce9c-4954-4df7-8c3e-4a543a23b4d7.html
-  millbrae-council-3:
-    pick:
-      - Ann Schneider
-    quotes:
-      - text: She would provide some depth on the dais.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-schneider-yam-for-millbrae-city-council/article_54702e64-e769-4207-853e-172016ed3d6f.html
-  millbrae-council-4:
-    pick:
-      - Albert Yam
-    quotes:
-      - text: When it comes to downtown, which is critical to Millbrae’s character and success, Yam has better defined ideas that are in tune with the city’s small businesses.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-schneider-yam-for-millbrae-city-council/article_54702e64-e769-4207-853e-172016ed3d6f.html
-      - text: He wants to support more business diversity, expedite the permit process and connect travelers to the commercial corridor.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-schneider-yam-for-millbrae-city-council/article_54702e64-e769-4207-853e-172016ed3d6f.html
-      - text: Nguyen is service oriented, which is good, but Yam is action oriented, which is better.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-schneider-yam-for-millbrae-city-council/article_54702e64-e769-4207-853e-172016ed3d6f.html
-  redwood-city-measure-e:
-    pick: N
-    quotes:
-      - text: Because Measure E does not provide per-unit fee exemptions for below-market rate housing providers, it may actually deter such nonprofits from providing that type of housing in the city.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-no-on-measure-e/article_65301122-b75d-4631-98c7-da94cd268b19.html
-  san-bruno-council-1:
-    pick:
-      - Kingsley Ma
-  san-bruno-council-4:
-    pick:
-      - Marty P. Medina
-  san-bruno-measure-s:
-    pick: Y
-  san-bruno-measure-dd:
-    pick: N
-  san-bruno-measure-ee:
-    pick: Y
-    quotes:
-      - text: San Bruno voters will be able to change the city’s business tax model into a tiered system that will make it more fair for small businesses, with a carveout for those who provide affordable housing.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measure-ee/article_4ba4be26-31b5-4893-ac57-4f17eba85424.html
-      - text: The tax is not designed to target small businesses, and more than 75% of businesses will not see a change if it’s approved.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measure-ee/article_4ba4be26-31b5-4893-ac57-4f17eba85424.html
-  san-carlos-council:
-    pick:
-      - Sara McDowell
-      - Adam Rak
-      - Pranita Venkatesh
-  san-carlos-measure-g:
-    pick: Y
   san-mateo-council-1:
     pick:
       - Lisa Diaz Nash
@@ -361,17 +234,146 @@ picks:
         source: https://www.smdailyjournal.com/opinion/editorials/editorial-nash-newsom-sahae-for-san-mateo-city-council/article_13221fdc-ae9a-4af4-bae4-90342ae8d51f.html
       - text: She knows the city, but also the district and is willing to work to make sure its residents are heard and, most importantly, get what they need.
         source: https://www.smdailyjournal.com/opinion/editorials/editorial-nash-newsom-sahae-for-san-mateo-city-council/article_13221fdc-ae9a-4af4-bae4-90342ae8d51f.html
-  san-mateo-measure-h:
+  burlingame-council-3:
+    pick:
+      - Howard Wettan
+    quotes:
+      - text: As a member of the Traffic, Safety and Parking Commission, Wettan knows the city’s needs to keep the streets safe for all through thoughtful decisions that don’t pit people against each other but rather look for wins for all.
+        source: https://www.smdailyjournal.com/opinion/editorials/wettan-for-district-3-burlingame-city-council/article_9d79323e-6766-4c12-a1cb-6115386874a2.html
+      - text: As a member of the Parks and Recreation Commission, Wettan didn’t shy from controversial topics and found solutions that benefited Burlingame.
+        source: https://www.smdailyjournal.com/opinion/editorials/wettan-for-district-3-burlingame-city-council/article_9d79323e-6766-4c12-a1cb-6115386874a2.html
+  millbrae-council-3:
+    pick:
+      - Ann Schneider
+    quotes:
+      - text: She would provide some depth on the dais.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-schneider-yam-for-millbrae-city-council/article_54702e64-e769-4207-853e-172016ed3d6f.html
+  millbrae-council-4:
+    pick:
+      - Albert Yam
+    quotes:
+      - text: When it comes to downtown, which is critical to Millbrae’s character and success, Yam has better defined ideas that are in tune with the city’s small businesses.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-schneider-yam-for-millbrae-city-council/article_54702e64-e769-4207-853e-172016ed3d6f.html
+      - text: He wants to support more business diversity, expedite the permit process and connect travelers to the commercial corridor.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-schneider-yam-for-millbrae-city-council/article_54702e64-e769-4207-853e-172016ed3d6f.html
+      - text: Nguyen is service oriented, which is good, but Yam is action oriented, which is better.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-schneider-yam-for-millbrae-city-council/article_54702e64-e769-4207-853e-172016ed3d6f.html
+  san-bruno-council-1:
+    pick:
+      - Kingsley Ma
+  san-bruno-council-4:
+    pick:
+      - Marty P. Medina
+  san-carlos-council:
+    pick:
+      - Sara McDowell
+      - Adam Rak
+      - Pranita Venkatesh
+  half-moon-bay-council-1:
+    pick:
+      - Robert Brownstone
+    quotes:
+      - text: David Gorn, running against Brownstone, is well-versed in the city and understands its operations. However, his emphasis on merely fighting the state is dangerous.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-booker-brownstone-and-ruddock-for-half-moon-bay-city-council/article_79bbc030-75ba-4470-9893-2489506d8b3e.html
+  half-moon-bay-council-4:
+    pick:
+      - Debbie Ruddock
+    quotes:
+      - text: Ron Kie, running against Ruddock, also understands the city and is well versed in its issues. Yet Ruddock has her pulse on the city and can navigate its politics well to find a solution that could serve the most people.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-booker-brownstone-and-ruddock-for-half-moon-bay-city-council/article_79bbc030-75ba-4470-9893-2489506d8b3e.html
+  half-moon-bay-council-5:
+    pick:
+      - Steven R. Booker
+  rtm:
     pick: Y
+  burlingame-measure-d:
+    pick: Y
+    quotes:
+      - text: Raising the hotel tax in Burlingame from 12% to 15% to generate an additional $5.7 million a year for the city’s coffers is a no-brainer.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measure-d/article_1202b9ee-9707-463f-9b29-b6605fc30017.html
+      - text: Out-of-town visitors bring revenue but they also bring impact, and the idea behind the tax is that the revenue will offset that impact on our roads, parks and other infrastructure.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measure-d/article_1202b9ee-9707-463f-9b29-b6605fc30017.html
+      - text: Hotel tax revenue is one of the more consistent drivers of tax revenue in Burlingame, and its 12% rate is lower than most other cities on the Peninsula.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measure-d/article_1202b9ee-9707-463f-9b29-b6605fc30017.html
+  redwood-city-measure-e:
+    pick: N
+    quotes:
+      - text: Because Measure E does not provide per-unit fee exemptions for below-market rate housing providers, it may actually deter such nonprofits from providing that type of housing in the city.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-no-on-measure-e/article_65301122-b75d-4631-98c7-da94cd268b19.html
+  half-moon-bay-measure-i:
+    pick: Y
+  san-bruno-measure-ee:
+    pick: Y
+    quotes:
+      - text: San Bruno voters will be able to change the city’s business tax model into a tiered system that will make it more fair for small businesses, with a carveout for those who provide affordable housing.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measure-ee/article_4ba4be26-31b5-4893-ac57-4f17eba85424.html
+      - text: The tax is not designed to target small businesses, and more than 75% of businesses will not see a change if it’s approved.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measure-ee/article_4ba4be26-31b5-4893-ac57-4f17eba85424.html
+  burlingame-sd-measure-r:
+    pick: Y
+  half-moon-bay-measure-q:
+    pick: Y
+    quotes:
+      - text: It provides housing described as needed in the city’s housing element.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measure-q/article_8a11ce9c-4954-4df7-8c3e-4a543a23b4d7.html
+      - text: It will be properly managed and eventually accepted. Not only that, it provides a form of housing that is needed by the community.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measure-q/article_8a11ce9c-4954-4df7-8c3e-4a543a23b4d7.html
+  san-carlos-sd-measure-k:
+    pick: Y
+    quotes:
+      - text: The San Carlos School District is one of the few in the county that is adding enrollment and its state-designated funding formula continues to be in flux — meaning officials are never sure how long the current way it receives tax revenue will continue.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measure-k/article_bd4952ba-c190-4a56-ae3f-e14f5b9356e2.html
+      - text: Approving Measure K would allow for more teachers to be funded.
+        source: https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measure-k/article_bd4952ba-c190-4a56-ae3f-e14f5b9356e2.html
   san-mateo-measure-f:
     pick: Y
-  south-san-francisco-council-3:
-    pick:
-      - Buenaflor (Flor) Nicolas
-    quotes:
-      - text: Flor Nicolas may not be the most progressive member of the South San Francisco City Council, but she listens to constituents, puts thought into her decisions and responds and votes accordingly.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-nicolas-for-south-san-francisco-district-3/article_a53021af-b9b9-4f1f-9745-42061a89773e.html
-      - text: District elections were intended to put elected officials more in touch with their constituents and Nicolas has proven she has her ear to the ground and responds accordingly.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-nicolas-for-south-san-francisco-district-3/article_a53021af-b9b9-4f1f-9745-42061a89773e.html
-      - text: Nicolas has a practical stance when it comes to city issues, and the city overall benefits from her know-how, perspective and experience.
-        source: https://www.smdailyjournal.com/opinion/editorials/editorial-nicolas-for-south-san-francisco-district-3/article_a53021af-b9b9-4f1f-9745-42061a89773e.html
+  san-mateo-measure-h:
+    pick: Y
+  san-carlos-measure-g:
+    pick: Y
+  san-bruno-measure-s:
+    pick: Y
+  smcccd-measure-v:
+    pick: Y
+  san-bruno-measure-dd:
+    pick: N
+  smfcsd-measure-w:
+    pick: Y
+  belmont-measure-y:
+    pick: Y
+  san-mateo-county-measure-j:
+    pick: Y
+  san-mateo-county-measure-u:
+    pick: Y
+  san-mateo-county-measure-l:
+    pick: N
+  san-mateo-county-measure-aa:
+    pick: N
+  prop-1:
+    pick: Y
+  prop-2:
+    pick: Y
+  prop-3:
+    pick: Y
+  prop-4:
+    pick: N
+  prop-5:
+    pick: N
+  prop-37:
+    pick: Y
+  prop-38:
+    pick: N
+  prop-39:
+    pick: N
+  prop-40:
+    pick: N
+  prop-41:
+    pick: N
+  prop-42:
+    pick: N
+  prop-43:
+    pick: N
+  prop-44:
+    pick: N
+  prop-45:
+    pick: N
